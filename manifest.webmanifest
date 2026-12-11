@@ -1,11 +1,11 @@
 {
-  "name": "Rep Club — Suivi fitness",
-  "short_name": "Rep Club",
+  "name": "Evolve Gym — suivi fitness",
+  "short_name": "Evolve Gym",
   "description": "Suivi fitness, nutrition et progression hors ligne.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f8f6f1",
-  "theme_color": "#191b2e",
+  "background_color": "#14181A",
+  "theme_color": "#14181A",
   "icons": [
     {
       "src": "icon-192.png",
