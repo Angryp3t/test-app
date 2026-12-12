@@ -3,6 +3,7 @@
   "short_name": "Evolve Gym",
   "description": "Suivi fitness, nutrition et progression hors ligne.",
   "start_url": "./",
+  "orientation": "portrait",
   "display": "standalone",
   "background_color": "#14181A",
   "theme_color": "#14181A",
