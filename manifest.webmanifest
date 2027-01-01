@@ -1,0 +1,30 @@
+{
+  "name": "Evolve Gym — suivi fitness",
+  "short_name": "Evolve Gym",
+  "description": "Suivi fitness, nutrition et progression hors ligne.",
+  "start_url": "./",
+  "orientation": "portrait",
+  "display": "standalone",
+  "background_color": "#14181A",
+  "theme_color": "#14181A",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
